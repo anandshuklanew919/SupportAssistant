@@ -1,0 +1,6 @@
+@SupportAssistant_HostAddress = http://localhost:5183
+
+GET {{SupportAssistant_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

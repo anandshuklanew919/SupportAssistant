@@ -1,0 +1,14 @@
+{
+  "message": "My internet is not working since yesterday, please help.",
+  "tone": "friendly"
+}
+
+{
+  "message": "I was charged twice for my subscription, can you fix this?",
+  "tone": "professional"
+}
+
+{
+  "message": "My order still hasn’t arrived, it’s been two weeks!",
+  "tone": "apologetic"
+}
